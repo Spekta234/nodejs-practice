@@ -2,6 +2,15 @@ POST http://localhost:5000/register
 Content-Type: application/json
 
 {
-    email: "spekta205@gmail.com",
-    password : "spekta2",
+    "email": "spekta205@gmail.com",
+    "password" : "spekta2"
+}
+
+###
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "email": "spekta205@gmail.com",
+    "password": "spekta2"
 }
