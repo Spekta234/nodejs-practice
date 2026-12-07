@@ -2,8 +2,8 @@ POST http://localhost:5000/register
 Content-Type: application/json
 
 {
-    "email": "spekta205@gmail.com",
-    "password" : "spekta2"
+    "email": "dontoverthinkit21@gmail.com",
+    "password" : "spekta20"
 }
 
 ###
@@ -11,6 +11,20 @@ POST http://localhost:5000/login
 Content-Type: application/json
 
 {
-    "email": "spekta205@gmail.com",
-    "password": "spekta2"
+    "email": "dontoverthinkit21@gmail.com",
+    "password": "spekta20"
 }
+
+###
+GET http://localhost:5000/me
+
+
+###
+GET http://localhost:5000/me
+Authorization: Bearer faketoken
+
+
+###
+
+GET http://localhost:5000/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc5NjY0OTA2NCwiZXhwIjoxNzk2NjUyNjY0fQ.Q5s8aFZ342GNtNkZYWjht2U4hzA0Bf-SsOhBgg2X4Jc
